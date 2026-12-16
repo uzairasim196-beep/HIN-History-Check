@@ -1,16 +1,45 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "hero": {
       "type": "hero",
-      "settings": {}
+      "settings": {
+        "report_product": "boat-history-report",
+        "eyebrow": "VESSEL HISTORY AT YOUR FINGERTIPS",
+        "heading": "Start Your Next Voyage With",
+        "accent": "Confidence.",
+        "description": "Explore the story behind your boat. Review available accident records, ownership information, safety recalls and vessel specifications in one report.",
+        "note_one": "12 character HIN lookup",
+        "note_two": "Detailed PDF reports"
+      }
     },
     "coverage": {
       "type": "coverage",
-      "settings": {}
+      "settings": {
+        "coverage_title": "A Complete View of",
+        "coverage_accent": "Your Vessel",
+        "coverage_description": "Discover the records that help you understand a boat before you make your next move.",
+        "accident_title": "Accident & Salvage History",
+        "accident_body": "Explore available incident records, reported damage, insurance losses and salvage information for the vessel.",
+        "title_title": "Title & Lien Check",
+        "title_body": "Review ownership records and available title or lien information before completing your purchase.",
+        "recall_tag": "SAFETY INFORMATION",
+        "recall_title": "Recall Lookups",
+        "recall_body": "Available manufacturer notices.",
+        "spec_title": "Technical Specs",
+        "spec_body": "Vessel dimensions and engine details."
+      }
     },
     "trust-strip": {
       "type": "trust-strip",
-      "settings": {},
       "blocks": {
         "0": {
           "type": "item",
@@ -42,33 +71,84 @@
         "1",
         "2",
         "3"
-      ]
+      ],
+      "settings": {
+        "heading": "HELPFUL RECORDS FOR A MORE INFORMED PURCHASE"
+      }
     },
     "about": {
       "type": "about",
-      "settings": {}
+      "settings": {
+        "heading": "Get to Know the History Behind",
+        "accent": "Every Boat",
+        "description": "A vessel can hold a history that is not visible from the dock. Our reports help boat buyers, owners and marine professionals review available records linked to a Hull Identification Number. Bring the information together, understand the details and ask the right questions before you commit.",
+        "badge": "HIN",
+        "badge_label": "VESSEL HISTORY REPORTS"
+      }
     },
     "detail-grid": {
       "type": "detail-grid",
-      "settings": {}
+      "settings": {
+        "detail_1_title": "Ownership records",
+        "detail_1_body": "Review available ownership and registration information.",
+        "detail_2_title": "Safety records",
+        "detail_2_body": "Look into recorded inspections and safety information.",
+        "detail_3_title": "Incident records",
+        "detail_3_body": "Explore documented accidents and reported damage.",
+        "detail_4_title": "Builder information",
+        "detail_4_body": "Discover available construction and manufacturer details.",
+        "detail_5_title": "Insurance history",
+        "detail_5_body": "Review available insurance and reported loss records.",
+        "detail_6_title": "Vessel title",
+        "detail_6_body": "Check available title details and lien information."
+      }
     },
     "how-to-order": {
       "type": "how-to-order",
-      "settings": {}
+      "settings": {
+        "steps_eyebrow": "A SIMPLE START",
+        "steps_title": "Your Boat Report in",
+        "steps_accent": "Three Steps",
+        "steps_description": "From hull number to helpful records, the process is straightforward.",
+        "step_1_title": "Add Your Hull Number",
+        "step_1_body": "Enter the 12 letters and numbers shown on your vessel. You can usually find the HIN on the transom.",
+        "step_2_title": "Review and Pay",
+        "step_2_body": "Confirm the boat number and report option, then complete your order through Shopify checkout.",
+        "step_3_title": "Receive Your Report",
+        "step_3_body": "We send your PDF report to the email address on your order. Check the delivery time shown before you purchase.",
+        "questions_contact": "Need help? Contact our team"
+      }
     },
     "history-split": {
       "type": "history-split",
-      "settings": {}
+      "settings": {
+        "heading": "Understand the Vessel Before You Buy",
+        "description": "A boat history report can help you connect ownership details, past incidents and recorded damage. It gives you a starting point for reviewing the condition of a vessel and discussing any concerns with the seller."
+      }
     },
     "report-contents": {
       "type": "report-contents",
-      "settings": {}
+      "settings": {
+        "services_eyebrow": "INSIDE YOUR REPORT",
+        "services_title": "The Details That",
+        "services_accent": "Matter",
+        "services_description": "Available information is organized into clear sections so you can review the vessel with confidence.",
+        "service_1_title": "Recorded accidents",
+        "service_1_body": "Check available reports of collisions, fires and groundings to understand the incidents connected with a vessel.",
+        "service_2_title": "Reported damage",
+        "service_2_body": "Review documented structural, mechanical or cosmetic damage and any available repair information.",
+        "service_3_title": "Salvage and losses",
+        "service_3_body": "Look for recorded total losses and salvage history that may be relevant to the boat you are considering.",
+        "service_4_title": "Storm exposure",
+        "service_4_body": "Explore available records of storm damage, repairs and associated insurance losses.",
+        "service_5_title": "Theft information",
+        "service_5_body": "Review available records of reported theft and recovery linked to the vessel.",
+        "service_6_title": "Safety recalls",
+        "service_6_body": "See matching recall information and manufacturer notices where records are available."
+      }
     },
     "testimonials": {
       "type": "testimonials",
-      "settings": {
-        "show_placeholder_reviews": true
-      },
       "blocks": {
         "review_1": {
           "type": "review",
@@ -76,8 +156,8 @@
             "quote": "“A boat history report is well worth the money, whether you’re a seller or a buyer getting one through a dealer. HinHistoryCheck provides full accident details from a boat’s previous history.”",
             "name": "Jonathan A.",
             "caption": "Verified Buyer",
-            "rating": 5,
-            "bundled_avatar": "jonathan"
+            "bundled_avatar": "jonathan",
+            "rating": 5
           }
         },
         "review_2": {
@@ -86,8 +166,8 @@
             "quote": "“It was a good idea to get a HinHistoryCheck report because I’m selling my boat and wanted one to show buyers. The report is very comprehensive and detailed.”",
             "name": "Howard S.",
             "caption": "Verified Buyer",
-            "rating": 5,
-            "bundled_avatar": "howard"
+            "bundled_avatar": "howard",
+            "rating": 5
           }
         },
         "review_3": {
@@ -96,8 +176,8 @@
             "quote": "“Thank you, HinHistoryCheck! I found a great place to buy a boat report from. The report is very detailed and easy to understand.”",
             "name": "Nyla H.",
             "caption": "Verified Buyer",
-            "rating": 5,
-            "bundled_avatar": "nyla"
+            "bundled_avatar": "nyla",
+            "rating": 5
           }
         }
       },
@@ -105,11 +185,13 @@
         "review_1",
         "review_2",
         "review_3"
-      ]
+      ],
+      "settings": {
+        "show_placeholder_reviews": true
+      }
     },
     "numbers": {
       "type": "numbers",
-      "settings": {},
       "blocks": {
         "0": {
           "type": "stat",
@@ -137,15 +219,22 @@
         "0",
         "1",
         "2"
-      ]
+      ],
+      "settings": {
+        "heading": "A Clearer",
+        "accent": "Picture"
+      }
     },
     "countries": {
       "type": "countries",
-      "settings": {}
+      "settings": {
+        "countries_title": "Vessel Records Across",
+        "countries_accent": "Borders",
+        "countries_description": "Record availability varies by country and vessel. Contact us to confirm coverage before ordering."
+      }
     },
     "faq": {
       "type": "faq",
-      "settings": {},
       "blocks": {
         "0": {
           "type": "question",
@@ -189,7 +278,8 @@
         "2",
         "3",
         "4"
-      ]
+      ],
+      "settings": {}
     }
   },
   "order": [
