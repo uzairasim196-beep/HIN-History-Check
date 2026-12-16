@@ -13,6 +13,9 @@
           <div class="review-user">
             {% if block.settings.avatar != blank %}
               {{ block.settings.avatar | image_url: width: 100 | image_tag: loading: 'lazy', alt: block.settings.name }}
+            {% elsif block.settings.bundled_avatar != blank and block.settings.bundled_avatar != 'none' %}
+              {% assign avatar_asset = block.settings.bundled_avatar | prepend: 'testimonial-' | append: '.png' %}
+              <img src="{{ avatar_asset | asset_url }}" width="48" height="48" loading="lazy" alt="{{ block.settings.name | escape }}">
             {% else %}
               <span class="review-initial" aria-hidden="true">{{ block.settings.name | slice: 0 | escape }}</span>
             {% endif %}
@@ -26,13 +29,21 @@
               assign name_key = 'copy.review_sample_name_' | append: i
               assign quote_key = 'copy.review_sample_quote_' | append: i
               assign sample_name = name_key | t
+              case i
+                when 1
+                  assign sample_avatar = 'testimonial-jonathan.png'
+                when 2
+                  assign sample_avatar = 'testimonial-howard.png'
+                when 3
+                  assign sample_avatar = 'testimonial-nyla.png'
+              endcase
             %}
             <article class="review-card">
               <div class="stars" aria-label="5 {{ 'copy.out_of_five' | t }}">★★★★★</div>
-              <p>{{ quote_key | t }}</p>
+              <p>{{ quote_key | t | escape }}</p>
               <div class="review-user">
-                <span class="review-initial" aria-hidden="true">{{ sample_name | slice: 0 }}</span>
-                <div><strong>{{ sample_name }}</strong><small>{{ 'copy.review_sample_caption' | t }}</small></div>
+                <img src="{{ sample_avatar | asset_url }}" width="48" height="48" loading="lazy" alt="{{ sample_name | escape }}">
+                <div><strong>{{ sample_name | escape }}</strong><small>{{ 'copy.review_sample_caption' | t }}</small></div>
               </div>
             </article>
           {% endfor %}
@@ -50,12 +61,12 @@
   "settings": [
     {
       "type": "paragraph",
-      "content": "Replace the sample cards with genuine customer reviews using Add block. Edit the text, customer name, description, photo and rating for each card."
+      "content": "Edit or remove the provided reviews using the blocks below. Select a bundled portrait, upload a custom customer image, and edit the review text, name, description and rating."
     },
     {
       "type": "checkbox",
       "id": "show_placeholder_reviews",
-      "label": "Show sample cards when no reviews are added",
+      "label": "Show default reviews when no reviews are added",
       "default": true
     }
   ],
@@ -66,28 +77,31 @@
         {
           "type": "review",
           "settings": {
-            "quote": "Add a customer review about how the boat history report helped them make a more informed purchase.",
-            "name": "Boat buyer",
-            "caption": "Sample review",
-            "rating": 5
+            "quote": "“A boat history report is well worth the money, whether you’re a seller or a buyer getting one through a dealer. HinHistoryCheck provides full accident details from a boat’s previous history.”",
+            "name": "Jonathan A.",
+            "caption": "Verified Buyer",
+            "rating": 5,
+            "bundled_avatar": "jonathan"
           }
         },
         {
           "type": "review",
           "settings": {
-            "quote": "Add a customer review about their experience checking ownership records and important vessel details.",
-            "name": "Boat owner",
-            "caption": "Sample review",
-            "rating": 5
+            "quote": "“It was a good idea to get a HinHistoryCheck report because I’m selling my boat and wanted one to show buyers. The report is very comprehensive and detailed.”",
+            "name": "Howard S.",
+            "caption": "Verified Buyer",
+            "rating": 5,
+            "bundled_avatar": "howard"
           }
         },
         {
           "type": "review",
           "settings": {
-            "quote": "Add a customer review about the clarity of their report and the support they received from your team.",
-            "name": "Marine professional",
-            "caption": "Sample review",
-            "rating": 5
+            "quote": "“Thank you, HinHistoryCheck! I found a great place to buy a boat report from. The report is very detailed and easy to understand.”",
+            "name": "Nyla H.",
+            "caption": "Verified Buyer",
+            "rating": 5,
+            "bundled_avatar": "nyla"
           }
         }
       ]
@@ -117,9 +131,33 @@
           "default": "Sample review"
         },
         {
+          "type": "select",
+          "id": "bundled_avatar",
+          "label": "Bundled customer image",
+          "options": [
+            {
+              "value": "none",
+              "label": "None (show initials)"
+            },
+            {
+              "value": "jonathan",
+              "label": "Jonathan A."
+            },
+            {
+              "value": "howard",
+              "label": "Howard S."
+            },
+            {
+              "value": "nyla",
+              "label": "Nyla H."
+            }
+          ],
+          "default": "none"
+        },
+        {
           "type": "image_picker",
           "id": "avatar",
-          "label": "Customer image"
+          "label": "Custom customer image (overrides bundled image)"
         },
         {
           "type": "range",

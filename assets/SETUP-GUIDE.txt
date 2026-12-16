@@ -22,7 +22,7 @@ A theme does not include access to a vessel database. Connect your existing repo
 CUSTOMIZATION
 Use the theme editor to reorder sections and change headings, descriptions, images, statistics and FAQ blocks. Additional interface labels are in the default theme language content.
 
-Three editable sample review cards are included after the report contents section. Replace sample text and identities with genuine customer feedback in the Testimonials section. Show testimonials navigation is enabled by default.
+Three editable, user-supplied review cards are included after the report contents section, each with its bundled portrait. Edit the review text, name, description, image and rating in the Testimonials section; upload a custom image to override the bundled portrait. Verify reviews and image permissions before publishing. Show testimonials navigation is enabled by default.
 
 The information strip allows optional source logos. Only add logos and source descriptions appropriate to the service you actually provide. Default statistics describe the form and report structure.
 
@@ -32,7 +32,7 @@ DESIGN AND CONTENT
 The reference is https://hinhistorycheck.com/products/hinhistorycheck
 This theme follows the navy and coral palette, Inter typography, full width image hero, pill search, service card arrangement, vessel image grids, order steps, country cards, FAQ and dark footer.
 The business name is HinHistoryCheck. The updated logo is included for the header and footer. The public contact email is hinhistorycheck@gmail.com. Clear Custom logo in Theme settings > Branding to use the included logo. Shopify admin store details and contact form recipient settings must be updated separately.
-The supplied copy is original and contains no dashes or hyphens in customer facing text. Full source website copy and third party testimonials have not been reproduced. Your own product titles and policy text remain controlled in Shopify.
+The supplied copy is original and contains no dashes or hyphens in customer facing text. The testimonial copy and portraits were supplied separately by the store owner. Your own product titles and policy text remain controlled in Shopify.
 
 ASSETS
 The boat photographs and service icons were obtained from the supplied reference page and packaged locally. Images use WebP. Fonts are self hosted. No images are fetched from the reference store during a customer visit.

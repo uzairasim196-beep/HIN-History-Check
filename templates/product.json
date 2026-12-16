@@ -73,28 +73,31 @@
         "review_1": {
           "type": "review",
           "settings": {
-            "quote": "Add a customer review about how the boat history report helped them make a more informed purchase.",
-            "name": "Boat buyer",
-            "caption": "Sample review",
-            "rating": 5
+            "quote": "“A boat history report is well worth the money, whether you’re a seller or a buyer getting one through a dealer. HinHistoryCheck provides full accident details from a boat’s previous history.”",
+            "name": "Jonathan A.",
+            "caption": "Verified Buyer",
+            "rating": 5,
+            "bundled_avatar": "jonathan"
           }
         },
         "review_2": {
           "type": "review",
           "settings": {
-            "quote": "Add a customer review about their experience checking ownership records and important vessel details.",
-            "name": "Boat owner",
-            "caption": "Sample review",
-            "rating": 5
+            "quote": "“It was a good idea to get a HinHistoryCheck report because I’m selling my boat and wanted one to show buyers. The report is very comprehensive and detailed.”",
+            "name": "Howard S.",
+            "caption": "Verified Buyer",
+            "rating": 5,
+            "bundled_avatar": "howard"
           }
         },
         "review_3": {
           "type": "review",
           "settings": {
-            "quote": "Add a customer review about the clarity of their report and the support they received from your team.",
-            "name": "Marine professional",
-            "caption": "Sample review",
-            "rating": 5
+            "quote": "“Thank you, HinHistoryCheck! I found a great place to buy a boat report from. The report is very detailed and easy to understand.”",
+            "name": "Nyla H.",
+            "caption": "Verified Buyer",
+            "rating": 5,
+            "bundled_avatar": "nyla"
           }
         }
       },

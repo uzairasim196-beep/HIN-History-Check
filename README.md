@@ -25,7 +25,7 @@ Test the flow on the Shopify hosted storefront with a valid test HIN and confirm
 
 ## Testimonials
 
-Three editable sample cards appear after the report contents and before the statistics on the home and product pages. Replace the sample text, names, descriptions, photos and ratings with genuine customer feedback in the Testimonials section of the theme editor.
+Three editable, user-supplied testimonials appear after the report contents and before the statistics on the home and product pages. Each includes a bundled portrait from the provided reference. Edit the text, name, description, photo and rating in the Testimonials section of the theme editor; upload a custom customer image to override the bundled portrait. Verify that reviews and portraits are genuine and used with permission before publishing.
 
 ## Brand and email
 
