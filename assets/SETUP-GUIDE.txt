@@ -1,0 +1,45 @@
+HINHISTORYCHECK SHOPIFY THEME
+
+This package is a native Shopify Online Store 2.0 theme. The Liquid templates are the primary source. The browser preview is rendered from those templates and is not a separate website converted into Shopify.
+
+INSTALL
+1. Open Online Store, Themes in Shopify admin.
+2. Use Add theme or Import theme, then upload this ZIP.
+3. Open Customize on the uploaded theme before publishing it.
+4. Open the Home page Hero section and select Report product, or choose it under Theme settings > Report checkout. Use your own product with its actual price and available variants. No product or variant ID from the reference store is included.
+5. Confirm HinHistoryCheck and hinhistorycheck@gmail.com under Theme settings > Branding. Leave Custom logo empty to use the restored original logo.
+6. Create a Contact page with handle contact and select its contact template. The theme has a native Shopify contact form.
+7. Add your store policies in Shopify Settings. The footer reads the policies that exist in your store.
+8. Review the theme on desktop and mobile, then publish when ready.
+
+PRODUCT AND ORDER FLOW
+The home page and the default product template contain the complete report landing page. On a product page, the form orders that product. On the home page, it uses the Hero section report product or the fallback product chosen in Theme settings > Report checkout.
+
+The only HIN entry validation is a maximum of 12 characters. Short entries, spaces, symbols and an empty entry are accepted. The entered value is preserved without trimming or changing its case. The form adds the report with HIN and Report Type line item properties and opens Shopify checkout directly. The price comes from the selected Shopify product. Repeating the same HIN for the same product and report type reuses the matching cart item.
+
+A theme does not include access to a vessel database. Connect your existing report fulfilment workflow or an app that reads the order HIN and delivers the PDF. The theme never fabricates a vessel report or marks a vessel clear based on format validation.
+
+CUSTOMIZATION
+Use the theme editor to reorder sections and change headings, descriptions, images, statistics and FAQ blocks. Additional interface labels are in the default theme language content.
+
+Three editable sample review cards are included after the report contents section. Replace sample text and identities with genuine customer feedback in the Testimonials section. Show testimonials navigation is enabled by default.
+
+The information strip allows optional source logos. Only add logos and source descriptions appropriate to the service you actually provide. Default statistics describe the form and report structure.
+
+The country grid follows the reference layout and states that record availability varies. Adjust the countries section to the actual coverage of your reporting service.
+
+DESIGN AND CONTENT
+The reference is https://hinhistorycheck.com/products/hinhistorycheck
+This theme follows the navy and coral palette, Inter typography, full width image hero, pill search, service card arrangement, vessel image grids, order steps, country cards, FAQ and dark footer.
+The business name is HinHistoryCheck. The updated logo is included for the header and footer. The public contact email is hinhistorycheck@gmail.com. Clear Custom logo in Theme settings > Branding to use the included logo. Shopify admin store details and contact form recipient settings must be updated separately.
+The supplied copy is original and contains no dashes or hyphens in customer facing text. Full source website copy and third party testimonials have not been reproduced. Your own product titles and policy text remain controlled in Shopify.
+
+ASSETS
+The boat photographs and service icons were obtained from the supplied reference page and packaged locally. Images use WebP. Fonts are self hosted. No images are fetched from the reference store during a customer visit.
+Hero photograph source: https://i.imgur.com/SoApNGG.jpeg
+Other vessel photographs and icons: https://hullradar.com/fassets/assets/images/
+Flags: https://flagpedia.net/data/flags/
+Inter fonts: Shopify font CDN as referenced by the source page.
+
+PREVIEW
+Preview the uploaded theme in Shopify and confirm the selected report product can be purchased. The Shopify contact form sends messages according to your Shopify notification settings. Importing this theme does not create products, pages, policies or report fulfillment services, and does not change your store domain or checkout branding.
